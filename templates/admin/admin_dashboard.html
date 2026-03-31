@@ -1,0 +1,27 @@
+{% extends "admin_base.html" %}
+
+{% block title %}Admin Dashboard{% endblock %}
+{% block page_title %}Dashboard{% endblock %}
+
+{% block content %}
+
+<div class="card-container">
+
+    <div class="card blue">
+        <h3>Total Users</h3>
+        <h1>{{ total_users }}</h1>
+    </div>
+
+    <div class="card green">
+        <h3>Total Predictions</h3>
+        <h1>{{ total_predictions }}</h1>
+    </div>
+
+    <div class="card purple">
+        <h3>Normal Users</h3>
+        <h1>{{ total_normal_users }}</h1>
+    </div>
+
+</div>
+
+{% endblock %}

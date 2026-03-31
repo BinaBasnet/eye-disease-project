@@ -1,0 +1,222 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f4f7f6;
+    color: #333;
+}
+
+/* =========================
+   NAVBAR (BASE.HTML)
+========================= */
+.navbar {
+    background: #1e293b;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    font-size: 1.3rem;
+}
+
+.navbar nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #00d1b2;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+main {
+    padding: 20px;
+}
+
+/* =========================
+   HERO SECTION (INDEX)
+========================= */
+.hero {
+    background: linear-gradient(135deg, #00d1b2, #1e293b);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+    border-radius: 15px;
+    margin: 30px auto;
+    max-width: 1000px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* =========================
+   FEATURES SECTION
+========================= */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 40px auto;
+    max-width: 1000px;
+}
+
+.feature-card {
+    background: white;
+    width: 280px;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card i {
+    font-size: 2.5rem;
+    color: #00d1b2;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn-primary {
+    background: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+}
+
+/* =========================
+   AUTH PAGES (LOGIN/REGISTER)
+========================= */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.auth-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 400px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+}
+
+.auth-title {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.auth-subtitle {
+    text-align: center;
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.error-box {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* =========================
+   RESULT PAGE
+========================= */
+.result-card {
+    background: white;
+    padding: 20px;
+    margin: 30px auto;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+    max-width: 500px;
+}
+
+.result-card img {
+    max-width: 250px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.prediction {
+    color: #00d1b2;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #1e293b;
+    color: white;
+    margin-top: 40px;
+}

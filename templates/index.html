@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Welcome to Eye Disease Prediction System</h2>
+        <p>Detect retinal diseases quickly and accurately using AI-powered deep learning.</p>
+
+        <a href="{{ url_for('login') }}" class="btn-primary hero-btn">Get Started</a>
+    </div>
+</section>
+
+<section class="features">
+
+    <div class="feature-card">
+        <i class="fas fa-eye"></i>
+        <h3>Retina Analysis</h3>
+        <p>Upload retinal images and get instant AI-based predictions.</p>
+    </div>
+
+    <div class="feature-card">
+        <i class="fas fa-user-md"></i>
+        <h3>Doctor Friendly</h3>
+        <p>Helps doctors quickly identify eye diseases with accuracy.</p>
+    </div>
+
+    <div class="feature-card">
+        <i class="fas fa-brain"></i>
+        <h3>AI Powered</h3>
+        <p>Built using CNN deep learning model trained on datasets.</p>
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #2c3e50;
+    position: fixed;
+    padding-top: 20px;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background: #34495e;
+}
+
+/* MAIN AREA */
+.main {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+/* TOP BAR */
+.topbar {
+    background:#34495e;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    color:white;
+}
+
+/* CARDS */
+.card-container {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+}
+
+.card h1 {
+    font-size: 40px;
+}
+
+/* COLORS */
+.blue { background: #3498db; }
+.green { background: #2ecc71; }
+.purple { background: #9b59b6; }
+/*for user and admin*/
+/* TABLE STYLE */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table th, .table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+.table th {
+    background: #2c3e50;
+    color: white;
+}
+
+/* DELETE BUTTON */
+.btn-delete {
+    background: red;
+    color: white;
+    padding: 6px 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn-delete:hover {
+    background: darkred;
+}

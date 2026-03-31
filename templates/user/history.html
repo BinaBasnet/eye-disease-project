@@ -1,0 +1,62 @@
+{% extends "user_base.html" %}
+
+{% block title %}Prediction History{% endblock %}
+
+{% block content %}
+
+<div class="history-container">
+
+    <h2>My Prediction History</h2>
+
+    {% if predictions|length == 0 %}
+        <p>No predictions found.</p>
+    {% else %}
+
+    <table class="history-table">
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Image</th>
+                <th>Result</th>
+                <th>Confidence</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+        {% for p in predictions %}
+        <tr>
+            <td>{{ p[0] }}</td>
+
+            <!-- Image -->
+            <td>
+                <img src="{{ url_for('static', filename='uploads/' + p[2]) }}" 
+                     width="80">
+            </td>
+
+            <!-- Result -->
+            <td>{{ p[3] }}</td>
+
+            <!-- Confidence -->
+            <td>{{ p[4] | round(2) }}%</td>
+
+            <!-- Date -->
+            <td>{{ p[5] }}</td>
+
+        </tr>
+        {% endfor %}
+
+        </tbody>
+    </table>
+
+    {% endif %}
+
+    <br>
+
+    <a href="{{ url_for('user_dashboard') }}" class="btn">⬅ Back to Dashboard</a>
+
+</div>
+
+{% endblock %}

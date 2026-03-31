@@ -1,0 +1,31 @@
+<!-- templates/user/user_dashboard.html -->
+{% extends "user_base.html" %}
+
+{% block title %}User Dashboard{% endblock %}
+
+{% block content %}
+
+<div class="dashboard">
+
+    <h1>Welcome, {{ session['username'] }}</h1>
+    <p>Upload retina images and get AI-based predictions.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Upload Image</h3>
+            <p>Get instant disease prediction</p>
+            <a href="{{ url_for('upload') }}">upload</a>
+        </div>
+
+        <div class="card">
+            <h3>History</h3>
+            <p>Check previous results</p>
+            <a href="{{ url_for('history') }}">View</a>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

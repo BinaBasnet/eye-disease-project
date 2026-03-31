@@ -1,0 +1,371 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #1f2937;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.user-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    padding: 25px 30px;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+}
+
+.logo span {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* NAV LINKS */
+.user-navbar nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.user-navbar nav a:hover {
+    background: rgba(255,255,255,0.15);
+    transform: translateY(-2px);
+}
+
+/* LOGOUT BUTTON */
+.logout {
+    background: #ef4444;
+}
+
+.logout:hover {
+    background: #dc2626;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+.user-container {
+    padding: 40px;
+}
+
+/* =========================
+   DASHBOARD TITLE
+========================= */
+.dashboard {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.dashboard h1 {
+    margin-top: 60px;
+    font-size: 35px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.dashboard p {
+    color: #6b7280;
+    margin-top: 8px;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   CARDS SECTION
+========================= */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* CARD DESIGN */
+.card {
+    background: white;
+    width: 300px;
+    Height: 300px;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    text-align: center;
+    border: 1px solid #eee;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+.card p {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 15px;
+}
+
+/* CARD BUTTON */
+.card a {
+    display: inline-block;
+    padding: 15px 15px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 25px;
+    transition: 0.3s;
+    margin-top:40px;
+}
+
+.card a:hover {
+    background: linear-gradient(135deg, #1d4ed8, #1e40af);
+    transform: scale(1.05);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 768px) {
+    .user-navbar {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
+/*upload.html css main part*/
+.upload-container {
+    width: 50%;
+    margin: auto;
+    margin-top: 50px;
+    padding: 20px;
+    text-align: center;
+    background: #f5f5f5;
+    border-radius: 10px;
+}
+
+.upload-box {
+    margin: 20px 0;
+}
+
+.btn {
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+.alert {
+    color: red;
+}
+/*result*/
+.result-container {
+    width: 60%;
+    margin: auto;
+    margin-top: 40px;
+    text-align: center;
+    background: #f9f9f9;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.image-box img {
+    border-radius: 10px;
+    margin: 15px 0;
+    border: 2px solid #ddd;
+}
+
+.result-box {
+    margin-top: 20px;
+}
+
+.result {
+    color: #007bff;
+    font-size: 28px;
+}
+
+.confidence {
+    color: #28a745;
+    font-size: 26px;
+}
+
+.actions {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 15px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+.secondary {
+    background: #28a745;
+}
+
+.secondary:hover {
+    background: #1e7e34;
+} 
+/*result page css*/
+.result-container {
+    width: 60%;
+    margin: auto;
+    margin-top: 40px;
+    text-align: center;
+    background: #f9f9f9;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.image-box img {
+    border-radius: 10px;
+    margin: 15px 0;
+    border: 2px solid #ddd;
+}
+
+.result-box {
+    margin-top: 20px;
+}
+
+.result {
+    color: #007bff;
+    font-size: 28px;
+}
+
+.confidence {
+    color: #28a745;
+    font-size: 26px;
+}
+
+.actions {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 15px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+.secondary {
+    background: #28a745;
+}
+
+.secondary:hover {
+    background: #1e7e34;
+}
+
+/*history*/
+.history-container {
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.history-table th,
+.history-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+.history-table th {
+    background: #007bff;
+    color: white;
+}
+
+.history-table tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+.history-table img {
+    border-radius: 5px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #0056b3;
+}

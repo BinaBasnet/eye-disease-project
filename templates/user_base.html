@@ -1,0 +1,33 @@
+<!-- templates/user/user_base.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}User Panel{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/user.css') }}">
+</head>
+<body>
+
+<!-- USER NAVBAR -->
+<header class="user-navbar">
+
+    <div class="logo">
+        <img src="{{ url_for('static', filename='images/eye_logo.png') }}" alt="logo">
+        <span>Eye Disease Prediction System</span>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('user_dashboard') }}">Dashboard</a>
+        <a href="{{ url_for('upload') }}">Upload</a>
+        <a href="{{ url_for('history') }}">History</a>
+        <a href="{{ url_for('logout') }}" class="logout">Logout</a>
+    </nav>
+
+</header>
+<!-- PAGE CONTENT -->
+<div class="user-container">
+    {% block content %}{% endblock %}
+</div>
+
+</body>
+</html>

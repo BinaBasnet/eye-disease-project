@@ -1,0 +1,41 @@
+{% extends "admin_base.html" %}
+
+{% block title %}User Predictions{% endblock %}
+{% block page_title %}User Predictions{% endblock %}
+
+{% block content %}
+
+<h3>Predictions of User: <b>{{ username }}</b></h3>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Image</th>
+            <th>Result</th>
+            <th>Confidence</th>
+            <th>Date</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for p in predictions %}
+        <tr>
+            <td>{{ p[0] }}</td>
+
+            <td>
+                <img src="{{ url_for('static', filename='uploads/' + p[2]) }}"
+                     width="80" height="80">
+            </td>
+
+            <td>{{ p[3] }}</td>
+
+            <td>{{ "%.2f"|format(p[4]) }}%</td>
+
+            <td>{{ p[5] }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+{% endblock %}

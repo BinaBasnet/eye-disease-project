@@ -1,0 +1,37 @@
+{% extends "user_base.html" %}
+
+{% block title %}Prediction Result{% endblock %}
+
+{% block content %}
+
+<div class="result-container">
+
+    <h2>Eye Disease Prediction Result</h2>
+
+    <!-- Uploaded Image -->
+    <div class="image-box">
+        <img src="{{ url_for('static', filename='uploads/' + image) }}" 
+             alt="Uploaded Image" 
+             width="250">
+    </div>
+
+    <!-- Result Section -->
+    <div class="result-box">
+
+        <h3>Predicted Disease:</h3>
+        <h2 class="result">{{ result }}</h2>
+
+        <h3>Confidence Level:</h3>
+        <h2 class="confidence">{{ confidence | round(2) }}%</h2>
+
+    </div>
+
+    <!-- Buttons -->
+    <div class="actions">
+        <a href="{{ url_for('upload') }}" class="btn">Try Another</a>
+        <a href="{{ url_for('history') }}" class="btn secondary"> View History</a>
+    </div>
+
+</div>
+
+{% endblock %}

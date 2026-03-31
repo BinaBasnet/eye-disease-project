@@ -1,0 +1,53 @@
+{% extends "user_base.html" %}
+
+{% block title %}Upload Eye Image{% endblock %}
+
+{% block content %}
+
+<div class="upload-container">
+
+    <h2>Upload Eye Image for Prediction</h2>
+    <p>Select a retinal image (JPG, PNG, JPEG)</p>
+
+    <!-- Flash Messages -->
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        <div class="alert">
+          {% for msg in messages %}
+            <p>{{ msg }}</p>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+    <!-- Upload Form -->
+    <form action="{{ url_for('upload') }}" method="POST" enctype="multipart/form-data">
+
+        <div class="upload-box">
+            <input type="file" name="image" id="imageInput" required>
+        </div>
+
+        <!-- Image Preview (optional but good UI) -->
+        <div class="preview">
+            <img id="previewImg" src="#" alt="Image Preview" style="display:none; width:200px; margin-top:10px;">
+        </div>
+
+        <button type="submit" class="btn">Predict Disease</button>
+    </form>
+
+</div>
+
+<!-- Simple JS for preview -->
+<script>
+document.getElementById("imageInput").onchange = function (event) {
+    let reader = new FileReader();
+    reader.onload = function () {
+        let img = document.getElementById("previewImg");
+        img.src = reader.result;
+        img.style.display = "block";
+    }
+    reader.readAsDataURL(event.target.files[0]);
+};
+</script>
+
+{% endblock %}
